@@ -1,0 +1,11 @@
+name: agrivision-ai
+title:
+username: agrivision-team
+account: agrivision-team
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18564451
+appGuid:
+bundleId: 12892676
+url: https://agrivision-team.shinyapps.io/agrivision-ai/
+version: 1
